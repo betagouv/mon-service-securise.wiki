@@ -1,0 +1,1 @@
+Le nom de la branche est en « _lower kebab case_ » et, dans la mesure du possible, décrit avec un nom (plutôt qu'un verbe) le thème de la _Pull Request_. Par exemple : `suppression-duplication-css`.
