@@ -6,3 +6,4 @@ Il s'agit d'un espace dans lequel l'équipe décrit ses compréhensions du proje
 
 # Standards & processus
 - [[ConventionNommageBranche]]
+- [[ConventionNommageCommits]]
