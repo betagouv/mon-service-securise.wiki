@@ -1,0 +1,1 @@
+`$ inkscape -D image-originale.svg -o image-prete-pour-latex.pdf --export-latex`
